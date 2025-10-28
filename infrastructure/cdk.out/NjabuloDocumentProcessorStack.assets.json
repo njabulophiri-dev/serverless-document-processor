@@ -1,0 +1,48 @@
+{
+  "version": "48.0.0",
+  "files": {
+    "faa95a81ae7d7373f3e1f242268f904eb748d8d0fdd306e8a6fe515a1905a7d6": {
+      "displayName": "NjabuloDocumentProcessorStack/Custom::S3AutoDeleteObjectsCustomResourceProvider Code",
+      "source": {
+        "path": "asset.faa95a81ae7d7373f3e1f242268f904eb748d8d0fdd306e8a6fe515a1905a7d6",
+        "packaging": "zip"
+      },
+      "destinations": {
+        "current_account-current_region-e31788a2": {
+          "bucketName": "cdk-hnb659fds-assets-${AWS::AccountId}-${AWS::Region}",
+          "objectKey": "faa95a81ae7d7373f3e1f242268f904eb748d8d0fdd306e8a6fe515a1905a7d6.zip",
+          "assumeRoleArn": "arn:${AWS::Partition}:iam::${AWS::AccountId}:role/cdk-hnb659fds-file-publishing-role-${AWS::AccountId}-${AWS::Region}"
+        }
+      }
+    },
+    "9b4fc905f91f0716078a88395821267190844955ae1ad20e693844967c948ab2": {
+      "displayName": "SpringDocumentProcessor/Code",
+      "source": {
+        "path": "asset.9b4fc905f91f0716078a88395821267190844955ae1ad20e693844967c948ab2.jar",
+        "packaging": "file"
+      },
+      "destinations": {
+        "current_account-current_region-ca8ac8e7": {
+          "bucketName": "cdk-hnb659fds-assets-${AWS::AccountId}-${AWS::Region}",
+          "objectKey": "9b4fc905f91f0716078a88395821267190844955ae1ad20e693844967c948ab2.jar",
+          "assumeRoleArn": "arn:${AWS::Partition}:iam::${AWS::AccountId}:role/cdk-hnb659fds-file-publishing-role-${AWS::AccountId}-${AWS::Region}"
+        }
+      }
+    },
+    "5d6060cb6b5f304fd419b2e28770cbf7a0721df0bde8e73e842f305ff327a8a3": {
+      "displayName": "NjabuloDocumentProcessorStack Template",
+      "source": {
+        "path": "NjabuloDocumentProcessorStack.template.json",
+        "packaging": "file"
+      },
+      "destinations": {
+        "current_account-current_region-afa060c1": {
+          "bucketName": "cdk-hnb659fds-assets-${AWS::AccountId}-${AWS::Region}",
+          "objectKey": "5d6060cb6b5f304fd419b2e28770cbf7a0721df0bde8e73e842f305ff327a8a3.json",
+          "assumeRoleArn": "arn:${AWS::Partition}:iam::${AWS::AccountId}:role/cdk-hnb659fds-file-publishing-role-${AWS::AccountId}-${AWS::Region}"
+        }
+      }
+    }
+  },
+  "dockerImages": {}
+}

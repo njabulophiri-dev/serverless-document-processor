@@ -1,0 +1,11 @@
+spring:
+  main:
+    web-application-type: none
+  cloud:
+    function:
+      definition: uppercase
+
+logging:
+  level:
+    com.njabulophiri_dev.documentprocessor: DEBUG
+    org.springframework.cloud.function: INFO

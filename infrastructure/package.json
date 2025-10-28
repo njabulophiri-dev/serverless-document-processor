@@ -1,0 +1,12 @@
+{
+  "name": "document-processor-infrastructure",
+  "version": "1.0.0",
+  "description": "CDK infrastructure for Njabulo's Document Processor",
+  "scripts": {
+    "cdk": "cdk"
+  },
+  "dependencies": {
+    "aws-cdk-lib": "^2.103.0",
+    "constructs": "^10.0.0"
+  }
+}
